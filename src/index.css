@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --nx-bg: #09090b;
+    --nx-surface: rgba(24, 24, 27, 0.78);
+    --nx-surface-solid: #18181b;
+    --nx-surface-secondary: rgba(39, 39, 42, 0.72);
+    --nx-accent: #8b5cf6;
+    --nx-accent-secondary: #06b6d4;
+    --nx-text: #fafafa;
+    --nx-text-secondary: #a1a1aa;
+    --nx-border: rgba(255, 255, 255, 0.1);
+    --nx-glow: rgba(139, 92, 246, 0.25);
+  }
+
+  html,
+  body,
+  #root {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    background: transparent !important;
+    color: var(--nx-text);
+    font-family: "Inter", "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    user-select: none;
+    overflow: hidden;
+  }
+}
+
+.nx-glass {
+  background: var(--nx-surface);
+  backdrop-filter: blur(22px) saturate(160%);
+  -webkit-backdrop-filter: blur(22px) saturate(160%);
+  border: 1px solid var(--nx-border);
+}
+
+.nx-glass-heavy {
+  background: rgba(12, 12, 16, 0.88);
+  backdrop-filter: blur(28px) saturate(180%);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  border: 1px solid var(--nx-border);
+}
+
+.nx-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.nx-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.nx-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 9999px;
+}
+
+.nx-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
